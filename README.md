@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0219-contains-duplicate-ii](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0217-contains-duplicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1748-sum-of-unique-elements](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [2418-sort-the-people](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2418-sort-the-people/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0022-generate-parentheses](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0043-multiply-strings/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2418-sort-the-people](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2418-sort-the-people/) | Easy |
@@ -139,6 +142,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0016-3sum-closest](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0018-4sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0217-contains-duplicate/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2418-sort-the-people](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2418-sort-the-people/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
@@ -204,15 +208,18 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1267-count-servers-that-communicate/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
