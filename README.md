@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0029-divide-two-integers](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0029-divide-two-integers/) | Medium |
 | [0043-multiply-strings](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0043-multiply-strings/) | Medium |
 | [0066-plus-one](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0067-add-binary/) | Medium |
 | [0189-rotate-array](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0189-rotate-array/) | Medium |
 | [0326-power-of-three](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0326-power-of-three/) | Easy |
 | [0380-insert-delete-getrandom-o1](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
@@ -81,6 +82,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- | ------- |
 | [0043-multiply-strings](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0043-multiply-strings/) | Medium |
 | [0054-spiral-matrix](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0067-add-binary/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/3360-stone-removal-game/) | Easy |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0022-generate-parentheses](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0043-multiply-strings](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0043-multiply-strings/) | Medium |
+| [0067-add-binary](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0067-add-binary/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0029-divide-two-integers/) | Medium |
+| [0067-add-binary](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/0067-add-binary/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
