@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1732-find-the-highest-altitude](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1748-sum-of-unique-elements/) | Easy |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2418-sort-the-people](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2418-sort-the-people/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1202-smallest-string-with-swaps](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1267-count-servers-that-communicate](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -351,4 +354,16 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Dhananjay9834/Leetcode-and-GFG/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
